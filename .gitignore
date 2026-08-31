@@ -1,0 +1,25 @@
+# Dependency directories
+node_modules/
+bower_components/
+
+# Build and compilation outputs
+dist/
+build/
+out/
+*.exe
+*.o
+
+# Environment variables and secrets
+.env
+.env.local
+secrets.json
+
+# IDE / Code Editor setups
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+
+# Operating system files
+.DS_Store
+Thumbs.db
